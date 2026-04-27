@@ -1,3 +1,20 @@
-#include <string>
+#ifndef HELLO_HPP
+#define HELLO_HPP
 
-std::string hello();
+#include "link.hpp"
+
+//The nodes of the linked list data structure should be objects
+class Node {
+private:
+    Link* data;
+    Node* nextNode;
+
+public:
+    Node(Link* data);
+
+    Node* next();
+    void setNext(Node* nextNode);
+    Link* getData();
+};
+
+#endif
